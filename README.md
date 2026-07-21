@@ -4,7 +4,7 @@
 
 This project is a comprehensive **Multimodal AI System** designed for the early detection and risk assessment of cervical cancer. It combines **clinical data** (age, history, etc.) and **Pap smear images** to provide accurate predictions.
 
-Key to this project is the integration of **Federated Learning (FL)**. This ensures patient privacy by training AI models locally on patient data without ever uploading sensitive raw images to a central training server.
+Key to this project is the integration of **Federated Learning (FL)**. This ensures patient privacy by training AI models locally on patient data without ever uploading sensitive raw images to a central server.
 
 ## Features
 
@@ -94,3 +94,7 @@ _Access the app at `http://127.0.0.1:8000/`._
     - View a dashboard of high-risk patients.
     - Review detailed reports including Grad-CAM heatmaps and SHAP plots.
     - Reply to patient queries.
+
+## License
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
