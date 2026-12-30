@@ -95,6 +95,30 @@ _Access the app at `http://127.0.0.1:8000/`._
     - Review detailed reports including Grad-CAM heatmaps and SHAP plots.
     - Reply to patient queries.
 
+## Architecture
+
+```mermaid
+flowchart LR
+    P[Patient / Doctor] --> W[Django web app]
+    W --> F[Fusion model<br/>clinical data + Pap smear image]
+    F --> X[Explainability<br/>Grad-CAM + SHAP]
+    X --> R[Risk report dashboard]
+    W --> L[Local training<br/>raw images stay at source]
+    L --> FL[Flower federated server]
+    FL --> G[Global model update]
+    G --> F
+```
+
+## Highlights
+
+- Multimodal risk assessment combining clinical data with Pap smear images.
+- Federated learning with Flower, so raw patient images stay at their source instead of a central server.
+- Explainable predictions: Grad-CAM heatmaps for images and SHAP for clinical features.
+- Role-based patient and doctor flows with a Django dashboard, Docker and docker-compose included.
+- Model and dataset published on Hugging Face: https://huggingface.co/bineesh627
+
+<!-- TODO screenshots: patient upload flow, risk result with Grad-CAM heatmap, doctor dashboard, SHAP explanation view. Add live demo or video link when deployed. -->
+
 ## License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
