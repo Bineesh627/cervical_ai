@@ -5,6 +5,23 @@
 
 ![CervicalAI secure login](docs/screenshot.svg)
 
+## Demo
+
+No public live demo is deployed yet. Run it locally (see the screenshot above for the login screen):
+
+```bash
+git clone https://github.com/Bineesh627/cervical_ai.git
+cd cervical_ai
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+python manage.py migrate
+python fedrated/fed_server.py  # terminal 1, federated learning server on port 8091
+python manage.py runserver     # terminal 2
+```
+
+Then open `http://127.0.0.1:8000/` and register as a Patient or Doctor.
+
 ## Overview
 
 This project is a comprehensive **Multimodal AI System** designed for the early detection and risk assessment of cervical cancer. It combines **clinical data** (age, history, etc.) and **Pap smear images** to provide accurate predictions.
@@ -122,7 +139,6 @@ flowchart LR
 - Role-based patient and doctor flows with a Django dashboard, Docker and docker-compose included.
 - Model and dataset published on Hugging Face: https://huggingface.co/bineesh627
 
-<!-- TODO screenshots: patient upload flow, risk result with Grad-CAM heatmap, doctor dashboard, SHAP explanation view. Add live demo or video link when deployed. -->
 
 ## License
 
