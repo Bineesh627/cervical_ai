@@ -1,5 +1,10 @@
 # Cervical Cancer Detection with Federated Learning
 
+
+## Screenshot
+
+![CervicalAI secure login](docs/screenshot.svg)
+
 ## Overview
 
 This project is a comprehensive **Multimodal AI System** designed for the early detection and risk assessment of cervical cancer. It combines **clinical data** (age, history, etc.) and **Pap smear images** to provide accurate predictions.
